@@ -1,0 +1,30 @@
+Admin Page:
+  1. Dashboard: Still don't have specific content
+  2. Patients: Completed
+  3. Doctors: Completed
+  4. Appointments: Completed
+  5. Medical Record: Completed
+  6. Patient Visit: Completed
+  7. Medical Plan: Completed
+
+Patient Page:
+  1. Appointment: Completed
+  2. Medical Record: Completed
+  4. Profile Page: 
+
+Doctor Page:
+  1. Dashboard: Need Page
+  2. Patient: Completed
+  3. Appointment: Completed
+  4. Medical Record: Completed
+  5. Medical Plan: Completed
+  6. Patient Visit: Completed
+  7. Profile Page: 
+
+
+
+
+
+
+
+
