@@ -1,31 +1,36 @@
-# 🛡️ MyWoundTrack: Wound Care Treatment Web System Development
+# 🩹 MyWoundTrack: Wound Care Treatment Web System Development
 
-Hybrid Explainable AI for ransomware detection using Random Forest.
+A web-based system for managing wound care treatment.
 
-## 📚 About Data
-The model analyses processed CSV event logs and classifies each event as ransomware or goodware. The baseline model uses 47 features.
+## 📚 About the Project
+MyWoundTrack helps [nurses / doctors / patients] to record and monitor wound treatment. It was developed to solve [problem, e.g. paper-based records that are hard to track]. Completed in August 2025.
 
 ## 💡 Highlights
-- Reduced features from 47 to 10 (78.72% reduction) using EMTVR
-- Combined four explainable AI methods: SHAP, LIME, PDP and PFI
-- Final model: 96.73% accuracy, 91.02% precision, 71.03% recall, 79.79% F1 score and 95.84% ROC-AUC
+- [Patient registration and records]
+- [Wound assessment and image upload]
+- [Treatment history and healing progress tracking]
+- [Appointment scheduling]
+- [Admin dashboard for managing users]
 
-## 📊 Visualization
+## 🛠️ Tools
+[PHP, MySQL, HTML, CSS, JavaScript]
 
-### Mainpage of the MyWoundTrack System
-![Upload page](Images/1.png)
+## 👤 My Role
+[What you did, e.g. designed the database and built the front end]
+
+## 📊 Screenshots
+
+### Main Page
+![MyWoundTrack main page](Images/1.png)
 
 ### Admin Dashboard
-![Detection overview](Images/2.png)
+![Admin dashboard](Images/2.png)
 
-### Model Performance (10 features)
-![Model performance](Images/3.png)
+### Patient Records
+![Patient records](Images/3.png)
 
-### SHAP Analysis (baseline model)
-![SHAP beeswarm](Images/4.png)
+### Wound Assessment
+![Wound assessment](Images/4.png)
 
-### Local Explanation
-![Local explanation](Images/5.png)
-
-### EMTVR Feature Ranking
-![EMTVR ranking](Images/6.png)
+### Treatment Progress
+![Treatment progress](Images/5.png)
