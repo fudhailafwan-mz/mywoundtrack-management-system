@@ -24,19 +24,19 @@ MyWoundTrack helps [nurses / doctors / patients] to record and monitor wound tre
 ### 🏠 Main Page
 The landing page of MyWoundTrack, with navigation to wound care, diabetes information and user sign-in.
 
-![MyWoundTrack main page](Images/1.png)
+![MyWoundTrack main page](woundscare/mainpage1.png)
 
 ### 🩹 Wound Care (Penjagaan Luka)
 A guide to treating wounds at home, with step-by-step instructions to help prevent infection and support healing.
 
-![Wound care guide](Images/2.png)
+![Wound care guide](woundscare/mainpage2.png)
 
 ### 🩸 Diabetes Section
 A short introduction to diabetes on the main page, with a button to learn more.
 
-![Diabetes section on the main page](Images/3.png)
+![Diabetes section on the main page](woundscare/penjagaanluka.png)
 
 ### 📖 Diabetes Information Page
 Explains what diabetes is and describes its types.
 
-![Diabetes information page](Images/4.png)
+![Diabetes information page](woundscare/diabetes.png)
