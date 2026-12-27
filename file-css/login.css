@@ -1,0 +1,170 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #ffffff;
+}
+
+.container {
+    display: flex;
+    width: 800px;
+    height: 550px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-section {
+    flex: 1;
+    background: rgb(56, 82, 187);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+}
+
+.welcome-section h1 {
+    color: #ffffff;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.welcome-section img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin-top: 15px;
+}
+
+.signin-section {
+    flex: 1;
+    background: #f6f4ef;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    font-family: "Patua One", serif;
+}
+
+.logo img {
+    width: 120px;
+    user-drag: none;
+    pointer-events: none;
+}
+
+h3 {
+    margin: 8px 0;
+    color: #333;
+    font-size: 18px;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #666;
+    font-size: 14px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    max-width: 280px;
+}
+
+form input {
+    margin: 8px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+form .login-btn {
+    margin-top: 8px;
+    padding: 8px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+form .signup-btn {
+    margin-top: 8px;
+    padding: 8px;
+    background-color: #fbe9e9;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        width: 90%;
+        height: auto;
+    }
+
+    .welcome-section {
+        padding: 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 22px;
+    }
+
+    .signin-section {
+        padding: 20px;
+    }
+
+    .logo img {
+        width: 70px;
+    }
+
+    form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .welcome-section {
+        padding: 15px;
+    }
+
+    .welcome-section h1 {
+        font-size: 18px;
+    }
+
+    .welcome-section img {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .signin-section {
+        padding: 15px;
+    }
+
+    form input {
+        padding: 6px;
+        font-size: 12px;
+    }
+
+    form .login-btn,
+    form .signup-btn {
+        padding: 6px;
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,88 @@
+.profile-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(238, 229, 204);
+  height: auto;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 40px 100px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  font-family: monospace;
+}
+
+.profile-image-section {
+  margin-right: 80px;
+  text-align: center; /* Ensure alignment */
+}
+
+.profile-image-section img {
+  width: 200px;
+  height: 210px;
+  border-radius: 50%;
+}
+
+.h5 {
+  margin-top: 60px; /* Adjust spacing above the username */
+  padding-bottom: 0; /* Remove unnecessary bottom padding */
+  font-size: 18px; /* Optional: Slightly adjust font size for better fit */
+}
+
+
+.profile-form-section {
+  max-width: 400px;
+  width: 100%;
+}
+
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.update-profile-button {
+  width: 100%;
+  padding: 10px;
+  background-color: #064e4c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.update-profile-button:hover {
+  background-color: #046a68;
+}
+
+.form-control-file {
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.remove-image-button {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+}
+
+.remove-image-button:hover {
+  background-color: #e53935;
+}

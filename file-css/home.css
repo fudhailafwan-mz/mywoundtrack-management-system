@@ -1,0 +1,338 @@
+/* General Reset */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+    font-family: 'Ubuntu';
+    scroll-behavior: smooth;
+}
+
+/* Body Reset */
+body {
+    font-family: 'Ubuntu';
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;  /* Prevent horizontal scrolling */
+}
+
+/* Main Section */
+.mainsection {
+    color: rgb(0, 0, 0);
+    background-color: #ffffff;
+    min-height: 100vh; /* Ensure full height */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Intro Content Layout */
+.intro-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex: 1; /* Let it take available space */
+    padding: 20px;
+    gap: 20px;
+    padding-top: 60px;
+}
+
+/* Intro Left Side */
+.intro {
+    max-width: 50%;
+    padding: 40px;
+    color: rgb(0, 0, 0);
+}
+
+.intro p {
+    padding-bottom: 30px;
+}
+
+.selamatdatang-word {
+    padding-top: 20px;
+    font-size: 60px;
+    padding-left: 40px;
+}
+
+.woundsmedicare-word {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 60px;
+    color: #4171b7;
+    padding-left: 40px;
+}
+
+.kesihatan {
+    font-family: 'Inter';
+    font-size: 1.2rem;
+    color: #4171b7;
+    padding-left: 40px;
+    padding-top: 20px;
+    margin: 0;
+}
+
+.intro p {
+    margin-top: 40px;
+    font-size: 18px;
+    padding-left: 40px;
+}
+
+/* Right Side */
+.intro-rightside {
+    max-width: 50%;
+    text-align: center;
+    padding-right: 120px;
+}
+
+.intro-rightside img {
+    width: 120%; /* Dibesar sedikit daripada saiz asal */
+    max-width: 700px; /* Had maks untuk memastikan ia tidak terlalu besar */
+    height: auto; /* Kekalkan nisbah aspek */
+}
+
+
+/* Responsive Design Adjustments */
+@media (max-width: 768px) {
+    .intro-content {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .intro,
+    .intro-rightside {
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .selamatdatang-word,
+    .woundsmedicare-word {
+        font-size: 1.8rem;
+        padding-left: 20px;
+    }
+
+    .kesihatan {
+        font-size: 1rem;
+        padding-left: 20px;
+    }
+
+    .intro-rightside img {
+        width: 100%;
+        height: auto;
+        max-width: 100%; /* Ensure the image never overflows */
+    }
+}
+
+/* Third Section */
+.thirdsection {
+    background-color: rgb(73, 57, 192);
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.thirdsection h1 {
+    padding-left: 115px;
+    color: #fff;
+}
+
+.pjenisluka {
+    color: #fff;
+    padding-left: 115px;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 15px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card1, .card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    background-color: #fff;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover, .card1:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card img, .card1 img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3, .card1 h3 {
+    margin: 15px 0 10px;
+    font-size: 18px;
+    color: #3a71c5;
+}
+
+.card p, .card1 p {
+    margin: 0 15px 15px;
+    font-size: 14px;
+    color: #666;
+}
+
+.card1 a, .card a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Second Section (Diabetes Section) */
+.secondsection {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    height: 94vh;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.second-page {
+    flex: 1;
+    padding-left: 115px;
+    padding-right: 20px;
+}
+
+.second-page h1 {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.second-page h3 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #457bcb;
+}
+
+.second-page p {
+    font-size: 1.25em;
+    line-height: 1.5;
+    margin-bottom: 20px;  /* Add some space at the bottom */
+    color: #666;
+    max-width: 100%; /* Ensure the paragraph doesn't overflow */
+}
+
+/* Diabetes Image (Right side) */
+.diabetes-rightside img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    padding-right: 100px;
+    margin-left: auto; /* Center the image */
+    margin-right: auto; /* Center the image */
+}
+
+/* Mobile Adjustments for Second Section (Diabetes) */
+@media (max-width: 768px) {
+    .secondsection {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .second-page {
+        padding-left: 20px;
+        padding-right: 20px;
+        text-align: center; /* Center text on mobile */
+    }
+
+    .second-page h1 {
+        font-size: 1.8em;
+    }
+
+    .second-page h3 {
+        font-size: 1.3em;
+        color: #457bcb;
+    }
+
+    .second-page p {
+        font-size: 1.1em;
+        line-height: 1.5;
+        text-align: center; /* Center text on mobile */
+    }
+
+    .diabetes-rightside img {
+        width: 100%; /* Make the image fully responsive */
+        height: auto; /* Maintain aspect ratio */
+        max-width: 100%; /* Ensure the image fits within the container */
+        margin-left: auto;
+        margin-right: auto; /* Center the image */
+    }
+}
+
+/* Mobile Adjustments for Small Screens */
+@media (max-width: 480px) {
+    .second-page {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .second-page h1 {
+        font-size: 1.5em;
+    }
+
+    .second-page h3 {
+        font-size: 1.1em;
+    }
+
+    .second-page p {
+        font-size: 1em; /* Smaller text for smaller screens */
+        text-align: center;
+    }
+
+    .diabetes-rightside img {
+        width: 100%;
+        height: auto; /* Adjust for small screens */
+        margin-left: auto; /* Center the image */
+        margin-right: auto; /* Center the image */
+    }
+}
+
+/* "Klik Sini" Button Styling */
+.learn-more-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    width: auto;  /* Allow auto width so it scales well */
+    text-transform: uppercase;
+}
+
+.learn-more-button:hover {
+    background-color: rgb(174, 201, 241);
+}
+
+/* Adjusting for Mobile to keep the same button look */
+@media (max-width: 768px) {
+    .learn-more-button {
+        width: auto; /* Maintain the width of the button */
+        font-size: 14px; /* Smaller font size on mobile */
+        padding: 10px 15px; /* Adjust padding for mobile */
+        margin-top: 20px; /* Add margin for spacing */
+        text-align: center; /* Center text in button */
+        margin-left: auto;
+        margin-right: auto; /* Center the button */
+    }
+}
+
+/* For Small Screens */
+@media (max-width: 480px) {
+    .learn-more-button {
+        font-size: 14px; /* Maintain font size */
+        padding: 8px 12px; /* Adjust padding for smaller screens */
+    }
+}
