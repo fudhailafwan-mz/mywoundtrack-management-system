@@ -18,19 +18,25 @@ MyWoundTrack helps [nurses / doctors / patients] to record and monitor wound tre
 ## 👤 My Role
 [What you did, e.g. designed the database and built the front end]
 
-## 📊 Screenshots
 
-### Main Page
+## 📊 Visualization
+
+### 🏠 Main Page
+The landing page of MyWoundTrack, with navigation to wound care, diabetes information and user sign-in.
+
 ![MyWoundTrack main page](Images/1.png)
 
-### Admin Dashboard
-![Admin dashboard](Images/2.png)
+### 🩹 Wound Care (Penjagaan Luka)
+A guide to treating wounds at home, with step-by-step instructions to help prevent infection and support healing.
 
-### Patient Records
-![Patient records](Images/3.png)
+![Wound care guide](Images/2.png)
 
-### Wound Assessment
-![Wound assessment](Images/4.png)
+### 🩸 Diabetes Section
+A short introduction to diabetes on the main page, with a button to learn more.
 
-### Treatment Progress
-![Treatment progress](Images/5.png)
+![Diabetes section on the main page](Images/3.png)
+
+### 📖 Diabetes Information Page
+Explains what diabetes is and describes its types.
+
+![Diabetes information page](Images/4.png)
