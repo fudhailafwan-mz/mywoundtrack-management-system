@@ -114,7 +114,3 @@ View personal medical records by date.
 
 ![Patient medical records](woundscare/patient-medicalrecord.png)
 
-### 👤 Patient Profile
-Update personal details and password.
-
-![Patient profile](woundscare/patient-profile.png)
