@@ -3,14 +3,15 @@
 A web-based system for managing wound care treatment.
 
 ## 📚 About the Project
-MyWoundTrack is a wound care web system for Klinik Kesihatan Daerah Besut, Terengganu. It provides health information on wound care and diabetes, and an admin section to manage patients, doctors and appointments. Completed in August 2025.
+MyWoundTrack is a wound care web system for Klinik Kesihatan Daerah Besut, Terengganu. It provides health information on wound care and diabetes, with separate portals for administrators, doctors and patients. Completed in August 2025.
 
 ## 💡 Highlights
 - Public information pages on wound care and diabetes
-- Admin dashboard with summary counts and monthly appointment chart
-- Patient management with search
-- Doctor registration and management
+- Role-based access for admin, doctor and patient
+- Dashboards with summary counts and monthly appointment charts
+- Medical records, wound assessments and wound treatment plans
 - Appointment scheduling with status tracking
+- Profile management for doctors and patients
 
 ## 🛠️ Tools
 PHP, MySQL, HTML, CSS, JavaScript
@@ -20,44 +21,100 @@ PHP, MySQL, HTML, CSS, JavaScript
 
 ## 📊 Visualization
 
+## 🌐 Public Pages
+
 ### 🏠 Main Page
-The landing page of MyWoundTrack, with navigation to wound care, diabetes information and user sign-in.
+The landing page, with navigation to wound care, diabetes information and user sign-in.
 
-![MyWoundTrack main page](woundscare/mainpage1.png)
-
-### 🩹 Wound Care (Penjagaan Luka)
-A guide to treating wounds at home, with steps to help prevent infection and support healing.
-
-![Wound care guide](woundscare/penjagaanluka.png)
+![Main page](woundscare/mainpage1.png)
 
 ### 🩸 Diabetes Section
 A short introduction to diabetes on the main page, with a button to learn more.
 
-![Diabetes section on the main page](woundscare/mainpage2.png)
+![Diabetes section](woundscare/mainpage2.png)
 
-### 📖 Diabetes Information Page
+### 🩹 Wound Care (Penjagaan Luka)
+A guide to treating wounds at home.
+
+![Wound care guide](woundscare/penjagaanluka.png)
+
+### 📖 Diabetes Information
 Explains what diabetes is and describes its types.
 
-![Diabetes information page](woundscare/diabetes.png)
+![Diabetes information](woundscare/diabetes.png)
 
 ## 🔐 Admin Section
 
-### 📈 Dashboard Overview
-Shows totals for patients, doctors, appointments, wound treatments and assessments, with a monthly appointment chart.
+### 📈 Dashboard
+Summary of patients, doctors, appointments, treatments and assessments.
 
 ![Admin dashboard](woundscare/admin-dashboard.png)
 
 ### 🧑 Patient Management
-Lets the admin search, view and delete patient records.
+Search, view and delete patient records.
 
-![Patient management](woundscare/admin-patients.png)
+![Admin patient management](woundscare/admin-patients.png)
 
-### 🩺 Doctor Management
-Lets the admin register, search, view and delete doctors.
+### 👨‍⚕️ Doctor Management
+Register, search, view and delete doctors.
 
-![Doctor management](woundscare/admin-doctors.png)
+![Admin doctor management](woundscare/admin-doctors.png)
 
 ### 📅 Appointment Management
-Lets the admin set appointments, filter them and track their status.
+Set, filter and track appointments.
 
-![Appointment management](woundscare/admin-appointment.png)
+![Admin appointment management](woundscare/admin-appointment.png)
+
+## 🩺 Doctor Section
+
+### 📈 Dashboard
+Overview of clinic totals and monthly appointments.
+
+![Doctor dashboard](woundscare/dr-dashboard.png)
+
+### 🧑 Patient Overview
+Search and view patient details.
+
+![Doctor patient overview](woundscare/dr-patients.png)
+
+### 📅 Appointments
+Set and manage appointments with patients.
+
+![Doctor appointments](woundscare/dr-appointments.png)
+
+### 📋 Medical Record
+Record diabetes status, wound type, location, size and tissue type.
+
+![Medical record form](woundscare/dr-medicalrecord.png)
+
+### 💊 Wound Treatment Plan
+Select cleansing solutions and primary and secondary dressings.
+
+![Wound treatment plan](woundscare/drwoundtreatmentplan.png)
+
+### 📝 Wound Assessment
+Record visit details, patient history and vital signs.
+
+![Wound assessment form](woundscare/dr-woundassessment.png)
+
+### 👤 Doctor Profile
+Update personal details and password.
+
+![Doctor profile](woundscare/dr-profile.png)
+
+## 🧑‍🦱 Patient Section
+
+### 📅 Appointment Overview
+View upcoming appointments and their status.
+
+![Patient appointments](woundscare/patient-appointment.png)
+
+### 📋 Medical Records
+View personal medical records by date.
+
+![Patient medical records](woundscare/patient-medicalrecord.png)
+
+### 👤 Patient Profile
+Update personal details and password.
+
+![Patient profile](woundscare/patient-profile.png)
